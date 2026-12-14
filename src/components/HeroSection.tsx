@@ -56,9 +56,9 @@ export function HeroSection() {
     >
       {/* Mobile Vertical Portrait (Focal point tuned so both faces stay clear) */}
       <img
-        src="/images/gallery/photo-02.jpg"
+        src="/images/couple-mobile.jpg"
         alt="Vivek and Akshata"
-        className="absolute inset-0 h-full w-full object-cover object-[50%_18%] sm:hidden"
+        className="absolute inset-0 h-full w-full object-cover object-[44%_22%] sm:hidden"
       />
 
       {/* Desktop Widescreen Portrait */}
