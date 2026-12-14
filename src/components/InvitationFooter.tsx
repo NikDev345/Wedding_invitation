@@ -11,7 +11,7 @@ export function InvitationFooter() {
         {weddingConfig.closingBlessing}
       </p>
       <p className="mt-4 text-[11px] font-medium tracking-[0.24em] text-[var(--gold)] uppercase">
-        {weddingConfig.bride.name} &amp; {weddingConfig.groom.name} · December 2026
+        {weddingConfig.groom.name} &amp; {weddingConfig.bride.name} · December 2026
       </p>
     </footer>
   )

@@ -199,6 +199,10 @@ export function EntryDoorOverlay({ isOpen, onOpen }: EntryDoorOverlayProps) {
             Welcome · Vivek <span className="italic text-[#f0ce78]">&amp;</span> Akshata
           </p>
 
+          <p className="mt-2 font-engraved text-xs font-medium tracking-[0.2em] text-[#f5df9c] uppercase drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)] sm:text-sm">
+            Welcome from Rangarej &amp; Bakale Family
+          </p>
+
           <button
             type="button"
             onClick={handleTriggerOpen}

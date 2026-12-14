@@ -87,8 +87,8 @@ export function RSVPSection() {
         With Love &amp; Warmth
       </p>
       <h2 className="mt-2 font-display text-3xl font-semibold text-[var(--ink)] sm:text-4xl">
-        Send a Blessing to {weddingConfig.bride.name} &amp;{' '}
-        {weddingConfig.groom.name}
+        Send a Blessing to {weddingConfig.groom.name} &amp;{' '}
+        {weddingConfig.bride.name}
       </h2>
       <p className="mt-2 text-sm text-[var(--ink-muted)]">
         Share a heartfelt wish or memory for the couple as they begin their new
@@ -131,7 +131,7 @@ export function RSVPSection() {
           <textarea
             id="blessing-message"
             rows={4}
-            placeholder="Write a beautiful wish for Akshata & Vivek..."
+            placeholder="Write a beautiful wish for Vivek & Akshata..."
             {...register('message')}
             className="mt-1.5 w-full resize-none border border-[var(--gold-line)] bg-[var(--bg)]/55 px-3.5 py-2.5 text-sm leading-relaxed text-[var(--ink)] placeholder:text-[var(--ink-muted)]/60 focus:border-[var(--forest)] focus:outline-none"
           />

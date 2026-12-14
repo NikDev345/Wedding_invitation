@@ -195,6 +195,9 @@ export function HeroSection() {
           <p className="mt-3 font-engraved text-sm font-medium tracking-[0.22em] text-[#f7ebd2] uppercase">
             28 December 2026 · Bagalkot, Karnataka
           </p>
+          <p className="mt-1.5 font-display text-base italic tracking-wide text-[#f2d68a] drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] sm:text-lg">
+            Welcome from Rangarej &amp; Bakale Family
+          </p>
         </motion.div>
       </div>
     </section>
