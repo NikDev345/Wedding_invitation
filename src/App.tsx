@@ -55,7 +55,7 @@ export function App() {
           <WeddingGallery />
           <EventDetails />
 
-          {/* When & Where — Pinned to Sri Padmavathi Mandapam, Bagalkot */}
+          {/* When & Where — Pinned to Shri Charantimath Kalyan Mantap, Bagalkot */}
           <TempleMargins
             variant="venue"
             showDivider
@@ -109,7 +109,7 @@ export function App() {
                   {weddingConfig.venue.name}
                 </p>
                 <p className="text-sm text-[var(--ink-muted)]">
-                  Bagalkot, Karnataka 587101
+                  {weddingConfig.venue.address}
                 </p>
               </div>
             </div>
@@ -135,15 +135,26 @@ export function App() {
               </button>
             </div>
 
-            <div className="mt-7 overflow-hidden border border-[var(--gold-line)] bg-[var(--surface)] p-2">
+            <a
+              href={weddingConfig.venue.mapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Shri Charantimath Kalyan Mantap, Bagalkot in Google Maps"
+              className="group relative mt-7 block overflow-hidden border border-[var(--gold-line)] bg-[var(--surface)] p-2 transition-colors hover:border-[var(--royal)] focus-visible:outline-2 focus-visible:outline-[var(--royal)]"
+            >
               <iframe
-                title="Sri Padmavathi Mandapam, Bagalkot Map"
-                src="https://www.google.com/maps?q=Sri+Padmavathi+Mandapam,Bagalkot,Karnataka&output=embed"
-                className="h-64 w-full border-0 sm:h-72"
+                title="Shri Charantimath Kalyan Mantap, Bagalkot Map"
+                src="https://www.google.com/maps?q=Shri+Charantimath+Kalyan+Mantap,APMC+Yard,Navanagar,Bagalkot,Karnataka,587103&output=embed"
+                className="pointer-events-none h-64 w-full border-0 sm:h-72"
                 loading="lazy"
+                tabIndex={-1}
                 referrerPolicy="no-referrer-when-downgrade"
               />
-            </div>
+              <span className="pointer-events-none absolute right-4 bottom-4 inline-flex items-center gap-1.5 border border-[#e5c374]/70 bg-[#101e34]/90 px-3.5 py-1.5 font-engraved text-xs font-medium tracking-[0.14em] text-[#fff9ee] uppercase shadow-md backdrop-blur-sm transition-transform group-hover:scale-[1.03]">
+                <MapPin className="h-3.5 w-3.5 text-[#e5c374]" />
+                <span>Tap to Open Map</span>
+              </span>
+            </a>
             </section>
           </TempleMargins>
 

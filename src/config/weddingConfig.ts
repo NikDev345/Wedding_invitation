@@ -46,9 +46,10 @@ export const weddingConfig = {
   timeDisplay: 'Muhurat · 8:20 AM & 12:24 PM',
   isoDateTime: '2026-12-28T08:20:00+05:30',
   venue: {
-    name: 'Sri Padmavathi Mandapam',
-    address: 'Temple Courtyard Road, Bagalkot, Karnataka 587101',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sri+Padmavathi+Mandapam+Bagalkot+Karnataka+587101',
+    name: 'Shri Charantimath Kalyan Mantap',
+    address: 'APMC Yard, Navanagar, Bagalkot, Karnataka – 587103',
+    mapsUrl:
+      'https://www.google.com/maps/search/?api=1&query=Shri+Charantimath+Kalyan+Mantap+APMC+Yard+Navanagar+Bagalkot+Karnataka+587103',
   },
   scheduleDays: [
     {
