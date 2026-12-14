@@ -44,10 +44,7 @@ export function App() {
     <MotionConfig reducedMotion="user">
       <EntryDoorOverlay
         isOpen={doorOpen}
-        onOpen={() => {
-          window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
-          setDoorOpen(true)
-        }}
+        onOpen={() => setDoorOpen(true)}
       />
       <div className="pale-canvas min-h-screen text-[var(--ink)]">
         <HeroSection />

@@ -12,14 +12,19 @@ export function EntryDoorOverlay({ isOpen, onOpen }: EntryDoorOverlayProps) {
   const [isOpening, setIsOpening] = useState(false)
 
   useEffect(() => {
-    if (!isOpen) {
-      setIsOpening(false)
+    if (!isOpen && !isOpening) {
       document.body.style.overflow = 'hidden'
     } else {
       document.body.style.overflow = ''
     }
     return () => {
       document.body.style.overflow = ''
+    }
+  }, [isOpen, isOpening])
+
+  useEffect(() => {
+    if (!isOpen) {
+      setIsOpening(false)
     }
   }, [isOpen])
 
@@ -62,9 +67,8 @@ export function EntryDoorOverlay({ isOpen, onOpen }: EntryDoorOverlayProps) {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
     setIsOpening(true)
     window.setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
       onOpen()
-    }, 4200)
+    }, 2400)
   }
 
   if (isOpen) return null
@@ -72,22 +76,13 @@ export function EntryDoorOverlay({ isOpen, onOpen }: EntryDoorOverlayProps) {
   return (
     <div
       ref={containerRef}
-      className="pointer-events-auto fixed inset-0 z-50 h-[100svh] w-screen overflow-hidden bg-transparent"
+      className={`fixed inset-0 z-50 h-[100svh] w-screen overflow-hidden bg-transparent ${
+        isOpening ? 'pointer-events-none' : 'pointer-events-auto'
+      }`}
       role="dialog"
       aria-modal="true"
       aria-label="Tirupati Temple Wedding Gate"
     >
-      {/* Skip Button */}
-      <button
-        type="button"
-        onClick={() => {
-          window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
-          onOpen()
-        }}
-        className="absolute top-4 right-4 z-40 cursor-pointer border border-[#e5c374]/60 bg-[#101e34]/80 px-4 py-1.5 font-engraved text-xs font-medium tracking-[0.18em] text-[#faf5eb] uppercase backdrop-blur-sm transition-colors hover:bg-[#1a2e4c] focus-visible:outline-2 focus-visible:outline-[#e5c374] sm:top-6 sm:right-6"
-      >
-        Skip
-      </button>
       {/* 3D Carved Tirupati Temple Double Doors (Transparent behind so Couple Photo reveals directly!) */}
       <div
         className="relative z-10 h-full w-full"
@@ -108,7 +103,7 @@ export function EntryDoorOverlay({ isOpen, onOpen }: EntryDoorOverlayProps) {
                 ? { rotateY: -94, x: '-22%', opacity: 0 }
                 : { rotateY: 0, x: 0, opacity: 1 }
             }
-            transition={{ duration: 4.2, ease: [0.25, 0.9, 0.3, 1] }}
+            transition={{ duration: 2.4, ease: [0.22, 1, 0.36, 1] }}
             className="relative h-full w-full origin-left overflow-hidden border-r border-black/40 shadow-[10px_0_35px_rgba(0,0,0,0.65)]"
           >
             <img
@@ -130,7 +125,7 @@ export function EntryDoorOverlay({ isOpen, onOpen }: EntryDoorOverlayProps) {
                 ? { rotateY: 94, x: '22%', opacity: 0 }
                 : { rotateY: 0, x: 0, opacity: 1 }
             }
-            transition={{ duration: 4.2, ease: [0.25, 0.9, 0.3, 1] }}
+            transition={{ duration: 2.4, ease: [0.22, 1, 0.36, 1] }}
             className="relative h-full w-full origin-right overflow-hidden border-l border-black/40 shadow-[-10px_0_35px_rgba(0,0,0,0.65)]"
           >
             <img
